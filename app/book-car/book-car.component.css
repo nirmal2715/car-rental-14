@@ -1,0 +1,90 @@
+.conatiner {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    background-color: beige;
+   padding: 10px;
+}
+
+
+.booking-form {
+    width: 65%;
+    background-color: white;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+
+.inout-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+.col-1 {
+    width: 45%;
+}
+
+.col-1 input {
+    width: 100%;
+    height: 39px;
+    outline: none;
+
+    margin-top: 10px;
+}
+
+.car-deatils {
+    width: 30%;
+    background-color: white;
+    padding: 10px;
+height: 455px;
+}
+
+.check {
+    margin-bottom: 20px;
+}
+
+.car-pic-rating {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.pic img {
+    width: 120px;
+    height: 120px;
+}
+
+.total-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.bold-price-era {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.confrm{
+    background-color: bisque;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.ren-btn button{
+    background-color: rgb(62, 62, 245);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px;
+    outline: none;
+    border-radius: 10px;
+    border: none;
+}

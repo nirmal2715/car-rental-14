@@ -1,0 +1,16 @@
+.container{
+    width: 100%;
+}
+.rent-car{
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+.left-side-img{
+    width: 49%;
+}
+.rigt-side-details{
+    width: 49%;
+    text-align: center;
+}

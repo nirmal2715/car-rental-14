@@ -1,0 +1,60 @@
+<section class="conatiner">
+    <div class="filter-togle">
+        <button (click)="togleFilter()">Filters</button>
+    </div>
+    <div class="filters" *ngIf="checkFilter">
+       
+        <form>
+            <label for="Make">Make</label>
+                <select id="Make">
+                    <option value="">1</option>
+                </select>
+
+            <label for="model">model</label>
+                <select id="model">
+                    <option value="">1</option>
+                </select>
+
+            <div>
+                <input type="range">
+            </div>
+
+            <div class="min-max-price">
+                <p>Minimum range 50,000 Rs</p>
+
+                <p>Maximium range 500M Rs</p>
+
+
+            </div>
+
+            <label for="RegistrationCity">Registration City</label>
+            <select id="RegistrationCity">
+                <option value="">1</option>
+            </select>
+
+            <label for="CarDocument">Car Document</label>
+            <select id="CarDocument">
+                <option value="">1</option>
+            </select>
+
+            <label for="Transmission">Transmission</label>
+            <select id="Transmission">
+                <option value="">1</option>
+            </select>
+
+            <div class="condation">
+                <button>New</button> <button>Used</button>
+            </div>
+            
+            <div class="fule-type">
+                <button>Petrol</button> <button>Diesel</button> <button>LPG</button> <button>CNG</button>
+            </div>
+            <div class="submit-btn">
+                <button>Apply</button>
+            </div>
+        </form>
+    </div>
+    <div class="products">
+        <app-cards [cradDataArray]="cradDataArray"></app-cards>
+    </div>
+</section>

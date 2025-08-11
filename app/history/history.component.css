@@ -1,0 +1,95 @@
+.com-title {
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-inline: 10px;
+}
+.history-card {
+    width: 48%;
+background-color:rgb(233, 222, 222);
+padding: 10px;
+}
+.car-img-spec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* margin-top: 15px; */
+}
+.car-name {
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 15px;
+}
+.car-book-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.car-book-buttons button{
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    padding-inline: 15px;
+    padding-block: 10px;
+    white-space:"nospace";
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.car-img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.car-img img{
+    width: 169px;
+
+    height: 79px;
+}
+.car-spec{
+    margin-top: 15px;
+}
+.car-spec ul {
+    padding: 0%;
+    margin: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.car-spec ul li {
+    list-style: none;
+padding: 0%;
+}
+.foter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.flex {
+    display: flex;
+    /* align-items: ; */
+    justify-content: space-between;
+}
+.car-img-spec {
+    width: 50%;
+}
+.car-deatils {
+    width: 45%;
+}
+.car-img-spec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}

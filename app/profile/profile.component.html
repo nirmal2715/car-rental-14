@@ -1,0 +1,78 @@
+<section class="container">
+    <div class="save-profile">
+        <button class="btn-style" style="background-color: green;">Save Profile</button>
+    </div>
+    <div>
+        <div class="user-profile">
+            <div class="Profile-img">
+                <img src="../../assets/user.jfif" alt="">
+            </div>
+            <button class="btn-style">Upload Picture</button>
+        </div>
+        <div class="input-groups">
+            <div class="col-1 input-style">
+                <label for="name">Full Name</label>
+                <input type="text">
+            </div>
+            <div class="col-1 input-style">
+                <label for="name">Email</label>
+                <input type="email">
+            </div>
+            <div class="col-1 input-style">
+                <label for="name">Phone</label>
+                <input type="tel">
+            </div>
+        </div>
+        <div class="input-groups">
+            <div class="col-1 input-style">
+                <label for="name">Post Code</label>
+                <input type="number">
+            </div>
+            <div class="col-1 input-style">
+                <label for="name">Address</label>
+                <input type="text">
+            </div>
+            <div class="col-1 gen">
+                <div class="gen-div">
+                    <label for="male">Male</label>
+                    <input type="checkbox" name="male" id="male">
+                </div>
+                <div class="gen-div">
+                    <label for="male">Female</label>
+                    <input type="checkbox" name="male">
+                </div>
+            </div>
+        </div>
+        <div class="input-groups">
+            <div class="col-1 input-style">
+                <label for="">Driving Linc</label>
+                <input type="text">
+            </div>
+            <div class="col-1">
+                <label for="bimg">Car Licence Back Image</label>
+                <label for="bimg" class="upload-img">Upload your licence back image,
+                    Supported Formats: JPG, PNG,;
+                    Max File Size:5MB. </label>
+                <input type="file" hidden id="bimg" #backimg>
+                <div style="text-align: end;margin-top: 15px; ">
+                    <button class="btn-style" (click)="backImage(backimg)">Upload image</button>
+                </div>
+            </div>
+            <div class="col-1">
+                <label for="fimg" class="upload-img">
+                    <img [src]="frntImage" alt="Uploaded Image Preview" *ngIf="frntImage; else placeholder">
+                    <ng-template #placeholder>
+                        Upload your licence back image,<br>
+                        Supported Formats: JPG, PNG;<br>
+                        Max File Size: 5MB.
+                    </ng-template>
+                </label>
+                <input type="file" hidden id="fimg" #frntimg>
+                
+                <div style="text-align: end; margin-top: 15px;">
+                    <button class="btn-style" (click)="frontImage(frntimg)">Upload image</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

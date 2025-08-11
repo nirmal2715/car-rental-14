@@ -1,0 +1,8 @@
+.title {
+    /* padding: 1rem; */
+padding-top: 5px;
+padding-bottom: 5px;
+    background-color: beige;
+    margin-bottom: 20px;
+    padding-inline-start: 10px;
+}

@@ -1,0 +1,39 @@
+<section class="container">
+    <div class="auth-side-img">
+        <img src="../../assets/auth-imgaes/Cover@2x.png" alt="">
+    </div>
+    <div class="auth-form">
+        <div class="web-logo">
+            <div>
+                <img src="../../assets/auth-imgaes/Group.png" alt="">
+            </div>
+        </div>
+        <div class="form-type-title">
+            <h3>Sign in to your Account</h3>
+            <h5>Welcome back! please enter your detail</h5>
+        </div>
+        <form method="post">
+
+            <label for="email">Email</label>
+            <input type="email" placeholder="test@gmail.com" [(ngModel)]="loginformdata.email" style="margin-bottom: 10px;" name="email">
+            <label for="Passowrd">Passowrd</label>
+            <input type="password" placeholder="********" [(ngModel)]="loginformdata.password" name="passowrd">
+
+        </form>
+        <div class="password-forget-area">
+            <div class="">
+                <input type="checkbox" name="Remember" id="Rememberme">
+                <label for="Rememberme">Remember me</label>
+            </div>
+            <div>
+                <a routerLink="/reset-password">Forgot Password?</a>
+            </div>
+        </div>
+        <div class="log-btn">
+            <button (click)="showFormData()">Log In</button>
+        </div>
+        <div>
+            <p> Dont have an account? <span><a routerLink="/sign-up">Sign Up</a></span></p>
+        </div>
+    </div>
+</section>

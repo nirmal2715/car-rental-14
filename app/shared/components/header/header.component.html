@@ -1,0 +1,38 @@
+<section class="container">
+
+    <div class="wrap-container-data">
+        <div class="log">
+            <img src="../../../../assets/auth-imgaes/Group.png" alt="">
+        </div>
+        <div class="nav-items">
+            <ul>
+                <li routerLink="/home" routerLinkActive="active">Home </li>
+                <li routerLink="/vehicle-listing" routerLinkActive="active">Vehicle Listing </li>
+                <li routerLink="/contact-us" routerLinkActive="active">Contact Us </li>
+
+            </ul>
+        </div>
+        <div class="profile">
+            <div class="user-profle">
+                <img src="../../../../assets/user.jfif" alt="" (click)="toglePopup()">
+            </div>
+            <div class="profile-popup" *ngIf="profilePopup">
+                <div class="user-name-profile">
+                    <div class="user-profle" >
+                        <img src="../../../../assets/photo-1494976388531-d1058494cdd8 1.png" alt="" >
+                    </div>
+                    <div class="user-name">
+                        <h4>Taimoor A</h4>
+                        <p>View and Edit you Profile</p>
+                    </div>
+                </div>
+                <ul>
+                    <li routerLink="/home">Home </li>
+                    <li routerLink="/vehicle-listing">Vehicle Listing </li>
+                    <li routerLink="/contact-us">Contact Us </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>

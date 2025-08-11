@@ -1,0 +1,38 @@
+<section class="container">
+    <div class="auth-side-img">
+        <img src="../../assets/auth-imgaes/Cover@2x.png" alt="">
+    </div>
+    <div class="auth-form">
+        <div class="web-logo">
+            <div>
+                <img src="../../assets/auth-imgaes/Group.png" alt="">
+            </div>
+        </div>
+        <div class="form-type-title">
+            <h3>OTP Verification</h3>
+            <h5>Please enter the OTP code we have send to your 
+                Registered email</h5>
+        </div>
+        <form method="post">
+
+            <label for="email">Otp</label>
+            <ng-otp-input  (onInputChange)="onOtpChange($event)"  [config]="{length:6}"></ng-otp-input>
+
+          
+            
+
+        </form>
+        <div class="time">
+            <p>0:59</p>
+        </div>
+        <div class="log-btn">
+            <button routerLink="/set-new-passowrd">Continue</button>
+        </div>
+        <div style="display: flex;
+        align-items: center;
+        justify-content: center;">
+            <a href="">Resend</a>
+        </div>
+        
+    </div>
+</section>

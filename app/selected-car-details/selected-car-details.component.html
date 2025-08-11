@@ -1,0 +1,100 @@
+<section class="product-details-conatiner">
+    <div class="product-images">
+        <div class="main-image">
+            
+            <img src="{{mainImg}}" width="100%" alt="">
+        </div>
+        <div class="product-sub-images">
+            <div class="child-image" *ngFor="let item of subImges">
+                <img src="{{item.img}}" alt="" (click)="chnagePic(item.img)" width="100%">
+            </div>
+
+        </div>
+    </div>
+    <div class="product-details">
+        <div class="details-card-top-data">
+            <div class="name-fvtr">
+                <div class="name">
+                    <h3>{{selectedData.carNmae}}  </h3>
+                </div>
+                <div class="fvtr">
+                    <img src="../../assets/Like.png" alt="">
+                </div>
+            </div>
+            <div class="rating">
+                <h4>5stars</h4>
+            </div>
+
+        </div>
+        <div class="product-info">
+            <p>{{selectedData.disc}}</p>
+        </div>
+        <div class="product-spec">
+            <div class="col-1">
+                <div class="lin-1">
+                    <p>Type Car</p>
+                    <p>{{selectedData.carType}}</p>
+                </div>
+                <div class="lin-1">
+                    <p>Gasoline </p>
+                    <p>{{selectedData.fuleType}}</p>
+                </div>
+            </div>
+
+            <div class="col-2">
+                <div class="lin-1">
+                    <p>Capacity</p>
+                    <p>{{selectedData.carPersonsSeats}}</p>
+                </div>
+                <div class="lin-1">
+                    <p>Steering </p>
+                    <p>{{selectedData.carEngType}}</p>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="Rent">
+            <div>
+                <div>
+                    <span>
+                        <span class="price">{{selectedData.carPrice}}/</span> days
+                    </span>
+                </div>
+                <div>
+                    <p>$100.00</p>
+                </div>
+
+            </div>
+            <div class="rent-btn">
+                <button>Rent Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="review-container">
+    <div class="user-name-profile-star-review">
+        <div class="user-name-profile">
+            <div class="user-profile">
+                <img src="../../assets/user.jfif" alt="">
+            </div>
+            <div class="user-name">
+                <h3>Alex Stanton</h3>
+                <p>CEO at Bukalapak</p>
+            </div>
+        </div>
+        <div class="date-reviw">
+            <div class="date">
+                <p>21 July 2022</p>
+            </div>
+            <div class="review">
+                <p>5 star</p>
+            </div>
+        </div>
+    </div>
+    <div class="review-text">
+        <p>We are very happy with the service from the MORENT App. Morent has a low price and also a large variety of
+            cars with good and comfortable facilities. In addition, the service provided by the officers is also very
+            friendly and very polite.</p>
+    </div>
+</section>

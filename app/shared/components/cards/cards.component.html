@@ -1,0 +1,49 @@
+<section class="container">
+
+    <div class="card" *ngFor="let item of cradDataArray">
+        <div class="card-top-details">
+            <div class="car-type">
+                <div>
+                    <h3>{{item.carNmae}} </h3>
+                </div>
+                
+            </div>
+            <div class="car-fvrt">
+                <img src="../../../../assets/Like.png" alt="">
+            </div>
+        </div>
+        <div class="car-type-name">
+            <p>{{item.carType}} </p>
+        </div>
+        <div class="car-img">
+            <div>
+                <img src="{{item.carImg}}" alt="">
+            </div>
+        </div>
+        <div class="car-spec">
+            <ul>
+                <li>
+                    <img src="../../../../assets/gas-station.png" alt=""> <span> {{item.carMilage}} L</span>
+                </li>
+                <li>
+                    <img src="../../../../assets/manual.png" alt=""> <span>{{item.carEngType}} </span>
+                </li>
+                <li>
+                    <img src="../../../../assets/profile-2user.png" alt=""> <span>{{item.carPersonsSeats}} </span>
+                </li>
+            </ul>
+        </div>
+        <div class="card-footer">
+            <div class="car-price">
+                <div>
+                    <span>pkr</span > <span class="price-span">{{item.carPrice}} /</span>
+                    <span>day</span>
+                </div>
+            </div>
+            <div class="booking-btn">
+                <button [routerLink]="'/selected-car/' + item.id">Book</button>
+            </div>
+        </div>
+    </div>
+</section>
+

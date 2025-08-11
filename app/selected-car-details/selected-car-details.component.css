@@ -1,0 +1,153 @@
+.product-details-conatiner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.product-images {
+    width: 70%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.main-image {
+    /* background-color: red; */
+    width: 860px;
+    margin-bottom: 15px;
+    height: 360px;
+    object-fit: cover;
+}
+
+.main-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.product-details {
+    width: 25%;
+    background-color: rgb(173, 197, 197);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.product-sub-images {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.child-image {
+    width: 148px;
+    height: 124px;
+}
+
+.child-image img {
+    width: 100%;
+}
+
+.name-fvtr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.name h3 {
+    margin: 0%;
+}
+
+.rating {
+    margin-top: 10px;
+
+}
+
+.child-image {
+    cursor: pointer;
+}
+
+.rating h4 {
+    margin: 0%;
+}
+
+.product-spec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.lin-1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.Rent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.rent-btn button {
+    padding: 0.8rem;
+    outline: none;
+    border: none;
+    background-color: rgb(78, 78, 228);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+.user-name-profile-star-review{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.user-name-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.user-profile img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+
+@media only screen and (min-width: 300px)and (max-width: 1300px){
+    .product-images {
+        width: 100%;
+    }
+    .product-details{
+        margin-top: 19px;
+        width: 70%;
+    }
+}
+
+@media only screen and (min-width: 300px)and (max-width: 1000px){
+.main-image {
+    width: 100%;
+    /* height: 100%; */
+}
+}
+@media only screen and (min-width: 300px)and (max-width: 760px){
+.product-details{
+    width: 100%;
+}
+}

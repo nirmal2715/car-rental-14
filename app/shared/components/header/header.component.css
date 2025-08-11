@@ -1,0 +1,98 @@
+.container {
+
+
+    background-color: antiquewhite;
+    padding: 10px;
+}
+
+.wrap-container-data {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.active{
+    border-bottom: 1px solid red;
+
+}
+.nav-items ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.nav-items ul li {
+    list-style: none;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.user-profle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.user-profle img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-popup {
+    position: absolute;
+    right: 20px;
+    top: 50px;
+    width: 229px;
+    height: 229px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.profile-popup ul {
+    padding: 0%;
+    margin: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+margin-top: 15px;
+
+}
+
+.profile-popup ul li {
+    width: 90%;
+    list-style: none;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-inline-start: 10px;
+ 
+}
+.user-name h4{
+    margin: 0%;
+}
+.profile-popup ul li:hover{
+    background-color:rgb(204, 196, 196);
+    cursor: pointer;
+
+}
+.user-name-profile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.user-name p{
+    margin-top: 0%;
+}

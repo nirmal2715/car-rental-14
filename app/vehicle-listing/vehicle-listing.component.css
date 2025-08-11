@@ -1,0 +1,85 @@
+.conatiner{
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    flex-wrap: wrap;
+    width: 100%;
+}
+.filters{
+    width: 30%;
+    /* background-color: aqua; */
+    padding-inline: 10px;
+}
+.filters form select{
+    width: 100%;
+    height: 39px;
+    margin-bottom: 15px;
+}
+.filters form input{
+    width: 100%;
+    height: 39px;
+    margin-bottom: 15px;
+}
+.filters form label{
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.filter-togle{
+    display: none;
+}
+.products{
+    width: 68%;
+}
+.condation{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.fule-type{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* margin-bottom: 10px; */
+}
+.submit-btn{
+    margin-top: 15px;
+
+}
+.submit-btn button{
+    width: 100%;
+    height: 39px;
+    color: white;
+    background-color: rgb(52, 52, 243);
+    font-size: 16px;
+    font-weight: 500;
+    outline: none;
+    border: none;
+}
+
+@media only screen and (min-width: 300px)and (max-width: 1200px){
+    .filter-togle{
+        display: block;
+    }
+    .filters{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+    .filters form{
+        width: 50%;
+    }
+    .products{
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width: 300px)and (max-width: 770px){
+.filters form{
+    width: 100%;
+}
+}
